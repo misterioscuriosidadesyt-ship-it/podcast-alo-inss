@@ -1,0 +1,18 @@
+name: Atualizar feed do podcast
+# Repositório PÚBLICO: os minutos do GitHub Actions são grátis aqui.
+on:
+  push: { paths: ["episodios.json", "show.json", "gerar_feed.py"] }
+  schedule: [{ cron: "*/30 * * * *" }]   # solta no feed o episódio cujo horário chegou
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: feed, cancel-in-progress: false }
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 gerar_feed.py
+      - run: |
+          git config user.name "robo-podcast"; git config user.email "robo-podcast@users.noreply.github.com"
+          git add feed.xml; git diff --cached --quiet && exit 0
+          git commit -q -m "feed atualizado"; git pull -q --rebase && git push -q
