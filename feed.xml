@@ -4,6 +4,7 @@
   <title>Alô INSS Podcast</title>
   <link>https://aloinss.com</link>
   <atom:link href="https://misterioscuriosidadesyt-ship-it.github.io/podcast-alo-inss/feed.xml" rel="self" type="application/rss+xml"/>
+  <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <language>pt-br</language>
   <description>O boletim do Alô INSS em áudio: tudo o que muda para o aposentado, o pensionista e quem recebe o BPC — calendário de pagamento, 13º, revisões, pente-fino e alertas de golpe, explicado de um jeito simples pela Ana Paula. Notícias todo dia em https://aloinss.com</description>
   <itunes:subtitle>Boletim INSS do aposentado</itunes:subtitle>

@@ -24,6 +24,7 @@ xml = f"""<?xml version="1.0" encoding="UTF-8"?>
   <title>{E(s['titulo'])}</title>
   <link>{E(s['site'])}</link>
   <atom:link href="{s['base']}/feed.xml" rel="self" type="application/rss+xml"/>
+  <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <language>{s['idioma']}</language>
   <description>{E(s['descricao'])}</description>
   <itunes:subtitle>{E(s['subtitulo'])}</itunes:subtitle>
